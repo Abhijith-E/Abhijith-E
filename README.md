@@ -21,4 +21,4 @@ AI • Machine Learning • Deep Learning • Computer Vision • Robotics • Q
 ### Connect With Me
 
 - GitHub: https://github.com/Abhijith-E
-- LinkedIn: https://www.linkedin.com/in/abhijith-e/
+- LinkedIn: https://www.linkedin.com/in/abhijith-e
