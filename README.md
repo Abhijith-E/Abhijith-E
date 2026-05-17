@@ -1,16 +1,27 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Abhijith-E/Abhijith-E/main/abhijith_ai_banner_under_1mb.jpg" width="100%">
+</p>
 
-<!--
-**Abhijith-E/Abhijith-E** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Abhijith</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+AI • Machine Learning • Deep Learning • Computer Vision • Robotics • Quantum Computing
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Interests
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Robotics
+- Mathematics
+- Quantum Computing
+
+---
+
+### 🌐 Connect With Me
+
+- GitHub: https://github.com/Abhijith-E
+- LinkedIn: https://www.linkedin.com/in/abhijith-e/
